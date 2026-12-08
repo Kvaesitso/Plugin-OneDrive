@@ -1,3 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <string name="app_name">Doplnok Kvaesitso pre OneDrive</string>
+    <string name="plugin_package_name">Integrácia OneDrive</string>
+    <string name="plugin_name">OneDrive</string>
+    <string name="plugin_description">Hľadať súbory na OneDrive</string>
+    <string name="plugin_state_login_required">Na použitie tohto doplnku sa prihláste pomocou svojho konta Microsoft.</string>
+    <string name="plugin_state_ready">Vyhľadajte súbory používateľa %1$s na OneDrive.</string>
 </resources>
